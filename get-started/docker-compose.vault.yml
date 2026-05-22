@@ -82,7 +82,7 @@ services:
       SECRETS_ENGINE: vault
       DB_NAME: postgresql://ddhub:password123@postgres:5432/ddhub
       PARENT_NAMESPACE: ddhub.apps.energyweb.iam.ewc
-      MTLS_ENABLED: "false"
+      MTLS_ENABLED: "true"
 
   ddhub-gateway-UI:
     image: aemocontainerregistry.azurecr.io/ddhub-client-gateway-frontend:latest
@@ -117,7 +117,7 @@ services:
       SECRETS_ENGINE: vault
       DB_NAME: postgresql://ddhub:password123@postgres:5432/ddhub
       PARENT_NAMESPACE: ddhub.apps.energyweb.iam.ewc
-      MTLS_ENABLED: "false"
+      MTLS_ENABLED: "true"
 
   ddhub-gateway-scheduler:
     image: aemocontainerregistry.azurecr.io/ddhub-client-gateway-scheduler:latest
@@ -144,9 +144,9 @@ services:
       VAULT_TOKEN: $VAULT_TOKEN
       SECRETS_ENGINE: vault
       DB_NAME: postgresql://ddhub:password123@postgres:5432/ddhub
-      DID_REGISTRY_ADDRESS: "0xc15d5a57a8eb0e1dcbe5d88b8f9a82017e5cc4af"
+      DID_REGISTRY_ADDRESS: "0xE29672f34e92b56C9169f9D485fFc8b9A136BCE4"
       PARENT_NAMESPACE: ddhub.apps.energyweb.iam.ewc
-      MTLS_ENABLED: "false"
+      MTLS_ENABLED: "true"
 
   proxy-server:
     image: nginx:alpine
